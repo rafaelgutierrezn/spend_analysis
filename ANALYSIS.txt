@@ -1,0 +1,94 @@
+SPEND ANALYSIS - DATA EXPLORATION FINDINGS
+==========================================
+Dataset: USASPENDING.GOV - Veterans Affairs Medical Supplies
+Period:  2025 H1
+Date explored: ___________
+Explored by:   ___________
+
+
+1. DATASET OVERVIEW
+-------------------
+Total rows:        ___
+Total columns:     ___
+Date range:        ___ to ___
+Total spend (USD): ___
+
+
+2. COLUMN INVENTORY
+-------------------
+List the columns found and what they contain:
+
+  Column name               | Type    | Example value       | Notes
+  --------------------------|---------|---------------------|-------
+  award_id                  |         |                     |
+  recipient_name            |         |                     |
+  action_date               |         |                     |
+  federal_action_obligation |         |                     |
+  (add more rows as needed) |         |                     |
+
+
+3. DATA QUALITY OBSERVATIONS
+-----------------------------
+Missing values:
+  - Column X has ___% nulls
+  - Column Y has ___% nulls
+
+Formatting issues:
+  - (e.g., dates in mixed formats, amounts with/without commas)
+
+Obvious dirty data:
+  - (e.g., recipient_name = "UNKNOWN", amounts = 0 or negative)
+
+
+4. DUPLICATE CANDIDATES (initial observations)
+------------------------------------------------
+Exact duplicates found:   ___
+Example:
+  Row 123: vendor=___, amount=___, date=___
+  Row 456: vendor=___, amount=___, date=___
+
+Near-duplicates (same vendor, similar amount, close dates):
+  Example:
+  Row 123: vendor=___, amount=___, date=___
+  Row 789: vendor=___, amount=___, date=___
+
+
+5. VENDOR NAME VARIATIONS (initial observations)
+-------------------------------------------------
+Same vendor, different names:
+  - "_______" vs "_______"
+  - "_______" vs "_______"
+
+How many unique vendor names: ___
+Estimated real unique vendors: ___
+
+
+6. PRICE VARIATION OBSERVATIONS
+---------------------------------
+Product/category with most price spread:
+  - Category: ___
+  - Min price: ___
+  - Max price: ___
+  - Spread:    ___x
+
+Other notable price variations:
+  -
+
+
+7. QUESTIONS FOR NEXT PHASE
+-----------------------------
+  1.
+  2.
+  3.
+
+
+8. POTENTIAL SAVINGS ESTIMATE (rough, before analysis)
+-------------------------------------------------------
+Duplicate elimination:  ~ $___
+Vendor consolidation:   ~ $___
+Price negotiation:      ~ $___
+TOTAL OPPORTUNITY:      ~ $___
+
+
+==========================================
+END OF EXPLORATION NOTES

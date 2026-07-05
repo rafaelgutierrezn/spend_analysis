@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:\\\\Proyectos\\\\Supply4AI\\\\spend-analysis\\\\data\" \"c:\\\\Proyectos\\\\Supply4AI\\\\spend-analysis\\\\src\" \"c:\\\\Proyectos\\\\Supply4AI\\\\spend-analysis\\\\output\")",
+      "Bash(python exploracion.py)",
+      "Bash(python create_subset.py)",
+      "Bash(python analyze_duplicates.py)",
+      "Bash(python analyze_loss.py)",
+      "Bash(python generate_pdf_report.py)",
+      "Bash(python fuzzy_match_suppliers.py)",
+      "Bash(python fuzzy_match_suppliers_optimized.py)",
+      "Bash(timeout 180 python purchase_pattern_analysis.py)",
+      "Bash(python purchase_pattern_analysis.py)",
+      "Bash(python generate_final_report.py)",
+      "Bash(python generate_detailed_report.py)",
+      "Bash(python -c \"import pandas as pd; df = pd.read_csv\\('data/supplier_consolidation_opportunities.csv'\\); print\\('Columns:', df.columns.tolist\\(\\)\\); print\\('\\\\nFirst 3 rows:'\\); print\\(df.head\\(3\\)\\)\")",
+      "PowerShell(cd \"c:\\\\Proyectos\\\\Supply4AI\\\\spend-analysis\"; Get-ChildItem -Path \"data\" -File | Where-Object { $_.Extension -eq \".csv\" -or $_.Extension -eq \".pdf\" } | Select-Object Name, @{Name=\"Size\"; Expression={\"{0:F1} KB\" -f \\($_.Length/1KB\\)}} | Format-Table -AutoSize)",
+      "Bash(python)",
+      "Bash(timeout 15 streamlit run dashboard_plastictech_v2.py --logger.level=error)",
+      "Bash(pkill -f \"streamlit run\")",
+      "Bash(timeout 15 streamlit run dashboard_v3.py --logger.level=error)"
+    ],
+    "additionalDirectories": [
+      "c:\\Proyectos\\Supply4AI\\spend-analysis"
+    ]
+  }
+}
